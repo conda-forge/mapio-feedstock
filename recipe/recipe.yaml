@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.12"
+  version: "0.8.13"
 
 package:
   name: mapio
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mapio/mapio-${{ version }}.tar.gz
-  sha256: 2751443eea6ce49823a4ed87ea00b4e7f8bd776a4014a9363967b06d4910c7f3
+  sha256: f5f4b81c2bd3e2aba01ffa017d740863806f238faf29a88a48a13e0c1647a3e1
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
